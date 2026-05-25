@@ -1,0 +1,26 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-dotenv>=1.0
+jinja2>=3.1
+opencv-contrib-python>=4.12,<4.13
+numpy>=1.26
+pydantic>=2.7
+pydantic-settings>=2.0
+requests>=2.31
+python-multipart>=0.0.9
+Pillow>=10.4
+
+# Firebase Admin SDK
+firebase-admin>=6.5
+
+# Upgraded face recognition — DeepFace with FaceNet512
+deepface>=0.0.93
+tf-keras>=2.16
+# Optional: face_recognition (dlib-based, high accuracy fallback)
+# face-recognition>=1.3.0
+
+# Anti-spoofing
+# silent-face-anti-spoofing  # install separately from GitHub if needed
+
+# Production
+gunicorn>=22.0
